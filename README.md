@@ -3,6 +3,11 @@
 ## Description
 This repository provides a comprehensive ROS2 package for integrating the Microsoft Kinect V1 sensor, enabling both raw sensor data acquisition and the conversion of depth images into laser scan messages. Designed to operate within a Dockerized ROS2 Humble environment on Ubuntu 22.04, this project addresses the compatibility challenges of using older hardware with modern ROS distributions. It includes a dedicated Kinect V1 driver and a utility for depth image to laser scan conversion, both configured with appropriate namespacing for seamless integration into larger robotic systems.
 
+## Result Video
+Below is a demonstration of the package in action:
+
+[![Watch the Result Video](https://img.shields.io/badge/Watch-Result%20Video-blue?style=for-the-badge&logo=google-drive)](https://drive.google.com/file/d/1ae4sp9A2-NM-ruzdGP2zZZUdogGowLQG/view?usp=drivesdk)
+
 ## Features
 -   **Kinect V1 ROS2 Driver (`kinect_ros2`)**: Publishes RGB, depth, and point cloud data from the Kinect V1 sensor.
 -   **Depth Image to Laser Scan Converter (`depthimage_to_laserscan`)**: Transforms depth camera data into `sensor_msgs/msg/LaserScan` messages, suitable for navigation and mapping algorithms.
@@ -126,6 +131,13 @@ Both `kinect_ros2` and `depthimage_to_laserscan` packages are designed with name
 
 ## Contributing
 Feel free to fork the repository, make improvements, and submit pull requests. For major changes, please open an issue first to discuss what you would like to change.
+
+## Contact
+
+- **Mutasim Alkamil**
+- [LinkedIn](https://www.linkedin.com/in/mutasim-al-kamil-40a299318)
+- Email: asoomkamel193@gmail.com
+- [GitHub](https://github.com/Asoomkamel)
 
 ## License
 This project is open-sourced under the [MIT License](LICENSE).
