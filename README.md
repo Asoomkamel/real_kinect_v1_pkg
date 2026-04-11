@@ -127,5 +127,3 @@ Both `kinect_ros2` and `depthimage_to_laserscan` packages are designed with name
 ## Contributing
 Feel free to fork the repository, make improvements, and submit pull requests. For major changes, please open an issue first to discuss what you would like to change.
 
-## License
-This project is open-sourced under the [MIT License](LICENSE).
